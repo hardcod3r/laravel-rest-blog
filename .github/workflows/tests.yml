@@ -45,4 +45,6 @@ jobs:
         run: php artisan migrate:fresh --seed --force
 
       - name: Run Pest
-        run: vendor/bin/pest -v
+        run: vendor/bin/pest --no-coverage -v
+
+

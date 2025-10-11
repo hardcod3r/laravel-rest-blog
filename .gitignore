@@ -20,6 +20,10 @@
 /storage/pail
 /vendor
 /coverage
+phpunit.xml.backup
+coverage.xml
+.phpunit.result.cache
+.phpunit.cache
 Homestead.json
 Homestead.yaml
 Thumbs.db
